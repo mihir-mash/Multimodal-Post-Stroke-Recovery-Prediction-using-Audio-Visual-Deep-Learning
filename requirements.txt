@@ -1,9 +1,30 @@
-numpy
-opencv-python
-scipy
-librosa
+# Experiments 1A, 1B and 1C (Google Colab or Python 3.11)
+numpy>=1.24,<2
+pandas>=2,<3
+openpyxl>=3.1
+scipy>=1.10
+scikit-learn>=1.2
+torch==2.9.1
+matplotlib>=3.7
+statsmodels>=0.14
+wildboottest>=0.3
+opencv-contrib-python>=4.8,<4.12
+
+# BiLSTM_Codes (additional dependencies)
+# FaceMesh uses mp.solutions. Use one OpenCV distribution for cv2.
+mediapipe==0.10.21
+protobuf>=4.25.3,<5
+moviepy>=1.0.3,<2
 dlib
-tensorflow
-scikit-learn
-pandas
-matplotlib
+pyrealsense2
+joblib
+tqdm
+librosa>=0.10
+soundfile
+praat-parselmouth
+# The audio examples use the array-based datasets.Audio interface.
+datasets>=2.19,<4
+transformers>=4.46,<5
+accelerate>=0.26
+torchaudio==2.9.1
+shap
